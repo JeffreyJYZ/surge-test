@@ -1,0 +1,7 @@
+{
+	"type": "module",
+	"name": "surge-test",
+	"scripts": {
+		"surge": "surge . jyz--surge-test.surge.sh"
+	}
+}
